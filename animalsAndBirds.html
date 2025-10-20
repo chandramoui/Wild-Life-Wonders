@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards with CSS Video Popup</title>
+    <link rel="stylesheet" href="css/project.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body class="animals-birds-bg">
+
+
+     <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Wildlife Wonders</div>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">☰</label>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="animalsAndBirds.html">Animals/Birds</a>
+      <a href="oceanCreatures.html">Ocean Creatures</a>
+       <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+
+
+
+
+    <h1 class="icon">WILD ANIMALS</h1>
+    <div class="container">
+        <!-- 10 cards -->
+        <div class="cards">
+            <div class="card">
+                <img src="images/tiger.jpeg" alt="Image 1">
+                <P>TIGER</P>
+                <a href="#popup1" class="btn">Click Me</a>
+            </div>
+            <div class="card">
+                <img src="images/WOLF.webp" alt="Image 2">
+                 <P>WOLF</P>
+                <a href="#popup2" class="btn">Click Me</a>
+            </div>
+            <div class="card">
+                <img src="images/RHINOCERS.webp" alt="Image 3">
+                 <P>RHINOCERS</P>
+                <a href="#popup3" class="btn">Click Me</a>
+            </div>
+            <div class="card">
+                <img src="images/PLACKPANTHER.webp" alt="Image 4">
+                 <P>BLACK PANTHER</P>
+                <a href="#popup4" class="btn">Click Me</a>
+            </div>
+            <div class="card">
+                <img src="images/LION.webp" alt="Image 5">
+                    <P>LION</P>
+                <a href="#popup5" class="btn">Click Me</a>
+            </div>
+            <div class="card">
+                <img src="images/LEOPARD.webp" alt="Image 6">
+                 <P>LEOPARD</P>
+                <a href="#popup6" class="btn">Click Me</a>
+            </div>
+            <div class="card">
+                <img src="images/GORILLA.webp" alt="Image 7">
+                    <P>GORILLA</P>
+                <a href="#popup7" class="btn">Click Me</a>
+            </div>
+            <div class="card">
+                <img src="images/FOX.webp" alt="Image 8">
+                 <P>FOX</P>
+                <a href="#popup8" class="btn">Click Me</a>
+            </div>
+            <div class="card">
+                <img src="images/ELEPHANT.webp" alt="Image 9">
+                 <P>ELEPHANT</P>
+                <a href="#popup9" class="btn">Click Me</a>
+            </div>
+            <div class="card">
+                <img src="images/BISON.webp" alt="Image 10">
+                 <P>BISON</P>
+                <a href="#popup10" class="btn">Click Me</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup content for each card -->
+    <div id="popup1" class="popup">
+        <div class="popup-content">
+            <a href="#" class="close">&times;</a>
+            <P>Tigers are the largest wild cats in the world, easily recognized by their striking orange coat with black stripes. They are powerful predators that mainly hunt deer, wild boar, and other large animals in forests and grasslands. Unfortunately, tigers are endangered due to habitat loss and poaching, making conservation efforts essential to protect these magnificent animals.
+            </P>
+            <video src="videos/tiger.mp4" controls></video>
+        </div>
+    </div>
+
+    <div id="popup2" class="popup">
+        <div class="popup-content">
+            <a href="#" class="close">&times;</a>
+            <P>WolF's are highly social and intelligent animals that live and hunt in packs, which helps them take down larger prey like deer and elk. They communicate using howls, body language, and scents to coordinate and maintain pack hierarchy. Wolves play a crucial role in maintaining the balance of ecosystems, but their numbers have declined in some regions due to habitat loss and hunting.
+            </P>
+            <video src="videos/wolf.mp4" controls></video>
+        </div>
+    </div>
+
+    <!-- Repeat similar popups for 3–10 -->
+    <div id="popup3" class="popup">
+        <div class="popup-content">
+            <a href="#" class="close">&times;</a>
+           <P>Rhinoceroses are large herbivores known for their thick skin and distinctive horns. They are endangered due to poaching and habitat loss, making their conservation crucial.
+            </P>
+            <video src="videos/RHINOCERS.mp4" controls></video>
+        </div>
+    </div>
+
+    <div id="popup4" class="popup">
+        <div class="popup-content">
+            <a href="#" class="close">&times;</a>
+           <P>Black panthers are melanistic variants of leopards or jaguars, known for their sleek black fur. They are elusive predators that hunt mainly at night and are threatened by habitat loss and poaching.
+            </P>
+            <video src="videos/bp.mp4" controls></video>
+        </div>
+    </div>
+
+    <div id="popup5" class="popup">
+        <div class="popup-content">
+            <a href="#" class="close">&times;</a>
+          <P>Lions are large, powerful big cats known as the "king of the jungle" and live in social groups called prides. They are skilled hunters, primarily preying on antelopes, zebras, and other herbivores.
+            </P>
+            <video src="videos/lion.mp4" controls></video>
+        </div>
+    </div>
+
+    <div id="popup6" class="popup">
+        <div class="popup-content">
+            <a href="#" class="close">&times;</a>
+           <P>Leopards are strong, agile big cats with distinctive spotted coats, known for their ability to climb trees. They are solitary hunters and adapt to a wide range of habitats, from forests to grasslands.
+            </P>
+            <video src="videos/LEOPARD.mp4" controls></video>
+        </div>
+    </div>
+
+    <div id="popup7" class="popup">
+        <div class="popup-content">
+            <a href="#" class="close">&times;</a>
+          <P>Gorillas are large, intelligent primates that live in family groups called troops in the forests of Africa. They are mostly herbivorous and are known for their gentle nature, but they are endangered due to habitat loss and poaching.
+            </P>
+            <video src="videos/gorilla.mp4" controls></video>
+        </div>
+    </div>
+
+    <div id="popup8" class="popup">
+        <div class="popup-content">
+            <a href="#" class="close">&times;</a>
+          <P>FOX are intelligent, social animals that live and hunt in packs to take down larger prey. They communicate through howls, body language, and scents, playing a key role in maintaining ecosystem balance.
+            </P>
+            <video src="videos/fox.mp4" controls></video>
+        </div>
+    </div>
+
+    <div id="popup9" class="popup">
+        <div class="popup-content">
+            <a href="#" class="close">&times;</a>
+          <P>Elephants are the largest land animals, known for their long trunks, tusks, and strong social bonds. They are herbivores and play a vital role in their ecosystems by shaping habitats and dispersing seeds.
+            </P>
+            <video src="videos/elephant.mp4" controls></video>
+        </div>
+    </div>
+
+    <div id="popup10" class="popup">
+        <div class="popup-content">
+            <a href="#" class="close">&times;</a>
+          <P>Bison are large, powerful herbivores native to North America and Europe, known for their shaggy coats and massive heads. They graze on grasslands and play an important role in maintaining the ecosystem.
+            </P>
+            <video src="videos/bison.mp4" controls></video>
+        </div>
+    </div>
+    <br>
+
+
+
+    <!-- Birds Section -->
+
+
+<h1 class="icon">BIRDS</h1>
+<div class="container">
+  <div class="cards">
+
+    <!-- Bird 1 -->
+    <div class="card">
+      <img src="images/batb.jpeg" alt="Bat">
+      <p>BAT</p>
+      <a href="#bird1" class="btn">Click Me</a>
+    </div>
+
+    <!-- Bird 2 -->
+    <div class="card">
+      <img src="images/falconb.jpeg" alt="Falcon">
+      <p>FALCON</p>
+      <a href="#bird2" class="btn">Click Me</a>
+    </div>
+
+    <!-- Bird 3 -->
+    <div class="card">
+      <img src="images/LOONSB.jpeg" alt="Loon">
+      <p>LOON</p>
+      <a href="#bird3" class="btn">Click Me</a>
+    </div>
+
+    <!-- Bird 4 -->
+    <div class="card">
+      <img src="images/kfb.jpeg" alt="Kingfisher">
+      <p>KINGFISHER</p>
+      <a href="#bird4" class="btn">Click Me</a>
+    </div>
+
+    <!-- Bird 5 -->
+    <div class="card">
+      <img src="images/ostrichb.jpeg" alt="Ostrich">
+      <p>OSTRICH</p>
+      <a href="#bird5" class="btn">Click Me</a>
+    </div>
+
+    <!-- Bird 6 -->
+    <div class="card">
+      <img src="images/owlb.jpeg" alt="Owl">
+      <p>OWL</p>
+      <a href="#bird6" class="btn">Click Me</a>
+    </div>
+
+    <!-- Bird 7 -->
+    <div class="card">
+      <img src="images/vultureb.jpeg" alt="Vulture">
+      <p>VULTURE</p>
+      <a href="#bird7" class="btn">Click Me</a>
+    </div>
+
+    <!-- Bird 8 -->
+    <div class="card">
+      <img src="images/velvetpurpleb.webp" alt="Velvet Purple Sunbird">
+      <p>VELVET PURPLE</p>
+      <a href="#bird8" class="btn">Click Me</a>
+    </div>
+
+    <!-- Bird 9 -->
+    <div class="card">
+      <img src="images/woodpeekerb.jpeg" alt="Woodpecker">
+      <p>WOODPECKER</p>
+      <a href="#bird9" class="btn">Click Me</a>
+    </div>
+  </div>
+</div>
+
+<!-- Bird Popups -->
+<div id="bird1" class="popup">
+  <div class="popup-content">
+    <a href="#" class="close">&times;</a>
+    <p>Bats are the only mammals capable of true flight. They use echolocation to find food and navigate in the dark. They play an important role in controlling insect populations.</p>
+  </div>
+</div>
+
+<div id="bird2" class="popup">
+  <div class="popup-content">
+    <a href="#" class="close">&times;</a>
+    <p>Falcons are fast-flying birds of prey with sharp eyesight. The peregrine falcon is the fastest bird, diving at over 300 km/h to catch its prey.</p>
+  </div>
+</div>
+
+<div id="bird3" class="popup">
+  <div class="popup-content">
+    <a href="#" class="close">&times;</a>
+    <p>Loons are water birds known for their haunting calls and ability to dive deep underwater to catch fish in northern lakes.</p>
+  </div>
+</div>
+
+<div id="bird4" class="popup">
+  <div class="popup-content">
+    <a href="#" class="close">&times;</a>
+    <p>Kingfishers are small, colorful birds with long beaks. They dive into water to catch fish and are known for their bright blue and orange feathers.</p>
+  </div>
+</div>
+
+<div id="bird5" class="popup">
+  <div class="popup-content">
+    <a href="#" class="close">&times;</a>
+    <p>Ostriches are the world’s largest birds. They cannot fly but can run up to 70 km/h using their strong legs for defense and speed.</p>
+  </div>
+</div>
+
+<div id="bird6" class="popup">
+  <div class="popup-content">
+    <a href="#" class="close">&times;</a>
+    <p>Owls are nocturnal birds with excellent night vision and silent flight. They can rotate their heads up to 270° and hunt small animals at night.</p>
+  </div>
+</div>
+
+<div id="bird7" class="popup">
+  <div class="popup-content">
+    <a href="#" class="close">&times;</a>
+    <p>Vultures are scavenger birds that feed on dead animals. They help clean the environment and prevent the spread of diseases.</p>
+  </div>
+</div>
+
+<div id="bird8" class="popup">
+  <div class="popup-content">
+    <a href="#" class="close">&times;</a>
+    <p>Velvet-purple sunbirds are tiny nectar-feeding birds with shiny purple feathers. Males have a bright metallic look and are often seen near flowers.</p>
+  </div>
+</div>
+
+<div id="bird9" class="popup">
+  <div class="popup-content">
+    <a href="#" class="close">&times;</a>
+    <p>Woodpeckers use their strong beaks to peck trees and find insects. Their heads are cushioned to absorb shocks and their sound marks their territory.</p>
+  </div>
+</div>
+
+
+   
+
+
+
+
+
+
+</body>
+</html>

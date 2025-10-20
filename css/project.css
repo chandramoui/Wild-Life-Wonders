@@ -1,0 +1,718 @@
+/* Background Video */
+.video-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.video-background video {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+/* body */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #111;
+  box-shadow: 0 5px 25px rgba(0, 191, 255, 0.5);
+  position: fixed;
+  top: 0;
+  width: 95%;
+  z-index: 100;
+}
+.logo {
+  color: #00bfff;
+  font-weight: bold;
+  font-size: 1.8rem;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  transition: 0.4s;
+  font-size: 18px;
+}
+.nav-links a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.nav-links a:hover {
+  color: #00bfff;
+}
+
+/* Hamburger icon */
+.menu-icon {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #00bfff;
+}
+#menu-toggle {
+  display: none;
+}
+#menu-toggle:checked ~ .nav-links {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Home layout */
+.main-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px;
+  flex-wrap: wrap;
+}
+.cards-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 250px;
+  /* margin-left: 200px;
+  margin-right: 200px; */
+  
+  
+}
+.card {
+  background: #111;
+  width: 600px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 0 55px rgba(12, 224, 54, 0.5);
+  transition: 0.3s;
+  margin-top: 100px;
+ 
+  
+}
+
+
+
+
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 35px rgba(29, 197, 68, 0.8);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 9px;
+}
+.card h3 {
+  margin: 7px 0;
+  color: #e7ede5;
+  padding: 0px;
+}
+.btn {
+  display: inline-block;
+  padding: 8px 20px;
+  background: #00bfff;
+  color: #000;
+  font-weight: bold;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  text-decoration: none;
+  box-shadow: 0 0 10px #00bfff;
+}
+.btn:hover {
+  background: #008ecc;
+  box-shadow: 0 0 20px #00bfff;
+}
+
+
+/* Gallery */
+.gallery {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.95);
+  padding: 50px;
+  overflow-y: auto;
+  z-index: 200;
+}
+.gallery:target {
+  display: block;
+}
+.gallery h2 {
+  text-align: center;
+  color: #00bfff;
+  margin-bottom: 50px;
+  text-shadow: 0 0 10px #00bfff;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 130px;
+}
+.gallery-grid img {
+  width: 100%;
+  border-radius: 10px;
+  transition: 0.3s;
+  border:2px solid cyan;
+  box-shadow: 0 0 10px #00bfff;
+  height: 200px;
+  width: 200px;
+  
+  
+}
+.gallery-grid img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #00bfff;
+}
+.close-btn {
+  position: fixed;
+  top: 20px;
+  right: 30px;
+  color: #00bfff;
+  font-size: 2rem;
+  text-decoration: none;
+}
+
+/* Preview */
+.preview {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  justify-content: center;
+  align-items: center;
+  z-index: 300;
+}
+.preview:target {
+  display: flex;
+}
+.preview img {
+  max-width: 80%;
+  border-radius: 12px;
+}
+.close-preview {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: #00bfff;
+  font-size: 2rem;
+  text-decoration: none;
+}
+
+/* Responsive styles */
+@media (max-width: 900px) {
+  .main-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+ 
+}
+
+@media (max-width: 600px) {
+  .menu-icon {
+    display: block;
+  }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #111;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    padding: 10px 0;
+  }
+  .nav-links a {
+    margin: 10px 0;
+  }
+  .card {
+    width: 90%;
+  }
+ 
+}
+
+
+
+
+
+
+
+
+
+
+/* ANIMALS AND BIRDS  */
+
+/* 🌲 Unique Forest Background for Animals & Birds Page */
+.animals-birds-bg {
+  background: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1600&q=80')
+              no-repeat center center / cover;
+  background-attachment: fixed;
+  position: relative;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* Overlay effect to darken the forest for better text contrast */
+.animals-birds-bg::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 40, 0, 0.6);
+  z-index: -1;
+}
+
+/* Responsive fix for smaller screens */
+@media (max-width: 768px) {
+  .animals-birds-bg {
+    background-attachment: scroll;
+    background-position: center;
+  }
+}
+.icon {
+    text-align: center;
+    color: cyan;
+    text-shadow: greenyellow 2px 2px 8px;
+    padding-top: 90px;
+    
+  
+  }
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000; /* pure black background */
+    color: #fff;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* Cards layout */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Card styling */
+.card {
+    background-color: #111; /* slightly lighter than black */
+    border-radius: 10px;
+    overflow: hidden;
+    width: calc((100% - 3 * 20px) / 4); /* 4 cards per row */
+    height: 350px;  /* fixed height */
+    box-shadow: 0 5px 15px rgba(0, 255, 255, 0.4); /* cyan shadow */
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Card images */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* scale image nicely */
+    display: block;
+    border-bottom: 1px solid #222;
+}
+
+/* Card button */
+.card .btn {
+    display: inline-block;
+    margin: 15px auto;
+    padding: 10px 20px;
+    background-color: #00bcd4; /* cyan base */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    box-shadow: 0 3px 8px rgba(0, 255, 255, 0.4); /* cyan shadow */
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.card .btn:hover {
+    background-color: #00ffff; /* lighter cyan on hover */
+    box-shadow: 0 5px 15px rgba(0, 255, 255, 0.6); /* stronger cyan shadow */
+}
+
+/* Card hover effect */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 255, 255, 0.5); /* stronger cyan shadow on hover */
+}
+
+/* Popup styles */
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.95); /* dark overlay */
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.popup:target {
+    display: flex;
+}
+
+.popup-content {
+    background-color: #222;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 800px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 5px 20px rgba(0, 255, 255, 0.4); /* cyan shadow on popup */
+}
+
+/* Video inside popup */
+.popup-content video {
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.popup-content h2 {
+    margin-top: 0;
+}
+
+/* Close button */
+.popup-content .close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    text-decoration: none;
+    font-size: 30px;
+    color: #fff;
+    font-weight: bold;
+}
+
+
+
+/* Stylish Close Button */
+.popup-content .close {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  text-decoration: none;
+  font-size: 35px;
+  color: #00ffff;
+  font-weight: bold;
+  background: #111;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,255,255,0.5);
+  transition: 0.3s;
+}
+.popup-content .close:hover {
+  background-color: #00ffff;
+  color: #111;
+  transform: scale(1.1);
+}
+
+
+.popup-content .close:hover {
+    color: #00ffff; /* cyan hover */
+}
+
+
+/* Responsive Breakpoints */
+@media screen and (max-width: 1000px) {
+    .card {
+        width: calc((100% - 2 * 20px) / 3); /* 3 cards per row */
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .card {
+        width: calc((100% - 1 * 20px) / 2); /* 2 cards per row */
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .card {
+        width: 100%; /* 1 card per row */
+    }
+}
+
+
+
+/* ocean creatures */
+
+
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { overflow-x:hidden; background:#000; color:#fff; }
+
+/* Background video */
+.video-background { position:fixed; top:0; left:0; width:100%; height:100%; z-index:-1; }
+.video-background video { width:100%; height:100%; object-fit:cover; }
+
+/* Navbar */
+.navbar { display:flex; justify-content:space-between; align-items:center; padding:15px 40px; background:#111; position:fixed; top:0; width:100%; z-index:100; box-shadow:0 5px 20px rgba(0,191,255,0.5); }
+.navbar .logo { color:#00bfff; font-weight:bold; font-size:1.8rem; }
+.nav-links { display:flex; gap:20px; }
+.nav-links a { color:#fff; text-decoration:none; transition:0.3s; }
+.nav-links a:hover { color:#00bfff; }
+
+/* Hamburger for mobile */
+.menu-icon { display:none; font-size:1.8rem; cursor:pointer; color:#00bfff; }
+#menu-toggle { display:none; }
+#menu-toggle:checked ~ .nav-links { display:flex; flex-direction:column; }
+
+/* Main container */
+.main-container { padding:120px 20px 50px; }
+.cards-container { display:flex; flex-wrap:wrap; gap:30px; justify-content:center; }
+
+/* Cards */
+.card {
+  position:relative;
+  width:280px;
+  background:#111;
+  border-radius:15px;
+  overflow:hidden;
+  text-align:center;
+  box-shadow:0 0 25px rgba(0,191,255,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img { width:100%; height:200px; object-fit:cover; border-radius:15px 15px 0 0; }
+.card h3 { margin:10px 0; }
+
+/* Hover effect */
+.card:hover { transform: scale(1.05); box-shadow:0 0 35px rgba(0,191,255,0.6); }
+
+/* Card hover content */
+.card-hover-content {
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.85);
+  color:#fff;
+  padding:15px;
+  transform:translateY(-100%);
+  opacity:0;
+  transition: all 0.4s ease;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  text-align:center;
+}
+.card:hover .card-hover-content { transform:translateY(0); opacity:1; }
+.card-hover-content p { font-size:0.9rem; }
+
+/* Responsive */
+@media(max-width:900px) { .card { width:45%; } }
+@media(max-width:600px) { .card { width:90%; } .menu-icon{ display:block; } .nav-links{ display:none; flex-direction:column; } }
+
+
+
+/* ABOUT PAGE  */
+
+/* 🌳 FOREST PAGE (Animals & Birds) - Unique Styling */
+.forest-page {
+  background: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1600&q=80')
+              no-repeat center center / cover;
+  background-attachment: fixed;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  position: relative;
+  min-height: 100vh;
+}
+
+.forest-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 30, 0, 0.5);
+  z-index: -1;
+}
+
+.forest-header {
+  text-align: center;
+  padding: 100px 20px 40px;
+  background: rgba(0, 0, 0, 0.4);
+  border-bottom: 2px solid #4CAF50;
+}
+
+.forest-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #a8ffb0;
+  text-shadow: 0 0 10px #4CAF50;
+}
+
+.forest-header p {
+  font-size: 1.2rem;
+  color: #d4ffd4;
+}
+
+.forest-section {
+  max-width: 900px;
+  margin: 60px auto;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.forest-section h2 {
+  color: #b3ffcc;
+  margin-bottom: 15px;
+}
+
+.forest-section p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #f0fff0;
+}
+
+.forest-section img {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 10px;
+  margin-top: 20px;
+  border: 2px solid #66ff99;
+}
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .forest-header h1 {
+    font-size: 2rem;
+  }
+
+  .forest-section {
+    margin: 40px 15px;
+    padding: 20px;
+  }
+}
+
+
+/* contact page */
+
+/* Header */
+.maria-header {
+    text-align: center;
+    padding: 80px 40px;
+    background-color: #f5f5f5;
+    color: #222;
+    
+}
+
+.maria-header h1 {
+    margin-bottom: 10px;
+}
+
+.maria-header p {
+    font-size: 16px;
+}
+
+/* Main Form */
+.samuel-main {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.olivia-section {
+    width: 100%;
+    max-width: 500px;
+}
+
+.emma-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.emma-form label {
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.emma-form input,
+.emma-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.liam-button {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #111;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.liam-button:hover {
+    background-color: #333;
+}
+
+/* Footer */
+.isabella-footer {
+    width: 100%;
+    
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 20px 10px;
+    box-sizing: border-box;
+    clear: both;
+    margin-top: 11%;
+}
+
+.jack-footer-inner p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+
+
+
+
+/* footer */
+
+
+
